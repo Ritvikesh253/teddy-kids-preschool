@@ -13,13 +13,13 @@ const DayCareSyllabus = ({ onClose }) => {
     ];
 
     const schedule = [
-        { time: "08:30 AM - 09:30 AM", title: "Warm Welcome & Free Play", desc: "Gentle drop-off, morning greetings, and interactive toy play." },
+        { time: "08:00 AM - 09:30 AM", title: "Warm Welcome & Free Play", desc: "Gentle drop-off, morning greetings, and interactive toy play." },
         { time: "09:30 AM - 10:30 AM", title: "Healthy Snack & Guided Activity", desc: "Nutritious morning snack followed by guided motor skill activities." },
         { time: "10:30 AM - 12:30 PM", title: "Playground & Creative Fun", desc: "Outdoor games, sensory play, storytelling, and music sessions." },
         { time: "12:30 PM - 01:30 PM", title: "Lunch & Hygiene Routine", desc: "Wholesome lunch, hand washing, and soothing cool-down time." },
         { time: "01:30 PM - 03:30 PM", title: "Rest & Nap Time", desc: "Calm music, peaceful sleep in dedicated temperature-controlled nap zone." },
         { time: "03:30 PM - 04:30 PM", title: "Evening Snack & Milk", desc: "Re-energizing healthy snacks and fresh milk." },
-        { time: "04:30 PM - 06:30 PM", title: "Fun Corner & Pickup", desc: "Puzzles, cartoons, art sessions, and parent pickup." },
+        { time: "04:30 PM - 08:00 PM", title: "Fun Corner & Pickup", desc: "Puzzles, cartoons, art sessions, and parent pickup." },
     ];
 
     return (
@@ -53,7 +53,7 @@ const DayCareSyllabus = ({ onClose }) => {
                     animate={{ y: 0, opacity: 1 }}
                     className="text-amber-600 font-bold tracking-[0.15em] md:tracking-[0.2em] uppercase text-xs"
                 >
-                    Day Care Program • Ages 1.5 - 10 Years
+                    Day Care Program • Ages 1.8 - 8 Years
                 </motion.span>
                 <motion.h2
                     initial={{ scale: 0.9, opacity: 0 }}

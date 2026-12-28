@@ -2,11 +2,11 @@ import { motion } from 'framer-motion';
 import { Clock, Sparkles } from 'lucide-react';
 
 const TIMINGS = [
-    { program: 'Play Group', age: '1.8 – 2.5 yrs', time: '9:30 AM – 12:30 PM' },
-    { program: 'Nursery', age: '2.5 – 3.5 yrs', time: '9:00 AM – 12:30 PM' },
-    { program: 'PP1 (LKG)', age: '3.5 – 4.5 yrs', time: '9:00 AM – 1:00 PM' },
-    { program: 'PP2 (UKG)', age: '4.5 – 5.5 yrs', time: '9:00 AM – 1:00 PM' },
-    { program: 'Day Care', age: '1.8 – 8 yrs', time: '9:00 AM – 6:30 PM' },
+    { program: 'Play Group', age: '2 – 3 Years', time: '9:30 AM – 12:00 PM' },
+    { program: 'Nursery', age: '3 – 4 Years', time: '9:00 AM – 12:30 PM' },
+    { program: 'PP1 (LKG)', age: '4 – 5 Years', time: '9:00 AM – 1:00 PM' },
+    { program: 'PP2 (UKG)', age: '5 – 6 Years', time: '9:00 AM – 2:30 PM' },
+    { program: 'Day Care', age: '1.8 – 8 Years', time: '8:00 AM – 8:00 PM' },
 ];
 
 const TimingsAndVisitSection = () => {
@@ -73,7 +73,7 @@ const TimingsAndVisitSection = () => {
 
                     <div className="mt-6 flex items-center gap-2 text-xs font-bold text-amber-700 bg-amber-50 border border-amber-100 px-4 py-3 rounded-2xl">
                         <Sparkles size={15} className="flex-shrink-0 text-honey" />
-                        <span>Closed on Sundays &amp; public holidays. Office open 9:00 AM – 6:30 PM.</span>
+                        <span>Closed on Sundays &amp; public holidays. Day Care is open 8:00 AM – 8:00 PM.</span>
                     </div>
                 </motion.div>
             </div>

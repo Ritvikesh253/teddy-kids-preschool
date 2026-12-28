@@ -5,7 +5,7 @@ import { ChevronDown } from 'lucide-react';
 const FAQS = [
     {
         q: 'What are the age criteria for admission?',
-        a: 'Play Group is for ages 1.8 to 2.5 years, Nursery for 2.5 to 3.5 years, PP1 (LKG) for 3.5 to 4.5 years, and PP2 (UKG) for 4.5 to 5.5 years. Day Care is available for ages 1.8 to 8 years.',
+        a: 'Play Group is for ages 2 to 3 years, Nursery for 3 to 4 years, PP1 (LKG) for 4 to 5 years, and PP2 (UKG) for 5 to 6 years. Day Care is available for ages 1.8 to 8 years.',
     },
     {
         q: 'Is the campus safe and monitored by CCTV?',
@@ -17,7 +17,7 @@ const FAQS = [
     },
     {
         q: 'Do you offer Day Care along with preschool?',
-        a: 'Yes! Parents can choose flexible Day Care timings (up to 6:30 PM) alongside Play Group, Nursery, PP1, or PP2, or enroll in standalone Day Care.',
+        a: 'Yes! Day Care is open from 8:00 AM to 8:00 PM and is available alongside Play Group, Nursery, PP1, or PP2, or as a standalone program.',
     },
     {
         q: 'How can I schedule a school visit before enrolling?',

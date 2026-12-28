@@ -180,7 +180,7 @@ const BentoPrograms = () => {
                     {/* Day Care Banner Card */}
                     <ProgramCard
                         title="Day Care"
-                        age="1.5 - 10 Years • Full Day & Half Day"
+                        age="1.8 - 8 Years • Full Day & Half Day"
                         highlightColor="#f59e0b"
                         delay={0.5}
                         isFeatured={true}
